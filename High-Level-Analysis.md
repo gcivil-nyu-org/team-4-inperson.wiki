@@ -21,7 +21,7 @@ Using the search bar, a user can look up a professor or course by course ID, cou
 ***
 ### Non-registered User
 A non-registered user is someone who does not have a RateNYU account. These users can only see courses and professors, as well as ratings and reviews. Non-registered users may be students who wish to learn about the quality of courses and instructors before enrolling at NYU and get a taste of what it's like to study at NYU.
-1. EPIC 1: Search courses/professor
+1. EPIC 1: Search Courses/Professors
 
 Using the search bar, a user can look up a professor or course by course ID, course name, or professor name. When users search for a course, the reviews and ratings for that specific course in relation to the professors that teach it will be returned. Similar to this, a search for a professor will produce results with the professor's rating and reviews for the courses they have taught.
 - As a user, I want to search a course by course id, so that I can see the reviews for this specific course.
@@ -35,6 +35,6 @@ An administrator is a super user with the authority to remove other users' revie
 
 If any registered user writes inappropriate reviews for any professor or a course, their review will be deleted by the administrator. 
 
-2. EPIC 2: Block accounts 
+2. EPIC 2: Block Accounts 
 
 If any registered user posts abusive reviews even after being warned then the administrator has the ability to block their account.
