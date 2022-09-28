@@ -1,6 +1,6 @@
 # High Level Context Diagram
 
-![RateNYU](https://user-images.githubusercontent.com/19339493/192059618-a99cac98-0737-4ab0-a376-d0f845796a8e.png)
+![RateNYU](https://user-images.githubusercontent.com/85571053/192857127-8feedfb7-6f49-43e1-a67d-a1ded31601b8.png)
 
 ***
 ## User Personas and Epics Description
