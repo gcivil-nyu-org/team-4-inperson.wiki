@@ -17,16 +17,16 @@ Registered users have the ability to find a professor or a course and can rate o
 
 3. EPIC 3 : Search Courses/Professors
 
-Using the search bar, a user can look up a professor or course by class ID, class name, or professor name. When users search for a course, the reviews and ratings for that specific course in relation to the professors that teach it will be returned. Similar to this, a search for a professor will produce results with the professor's rating and reviews for the courses they have taught.
+Using the search bar, a user can look up a professor or course by course ID, course name, or professor name. When users search for a course, the reviews and ratings for that specific course in relation to the professors that teach it will be returned. Similar to this, a search for a professor will produce results with the professor's rating and reviews for the courses they have taught.
 ***
 ### Non-registered User
 A non-registered user is someone who does not have a RateNYU account. These users can only see courses and professors, as well as ratings and reviews. Non-registered users may be students who wish to learn about the quality of courses and instructors before enrolling at NYU and get a taste of what it's like to study at NYU.
 1. EPIC 1: Search courses/professor
 
-Using the search bar, a user can look up a professor or course by class ID, class name, or professor name. When users search for a course, the reviews and ratings for that specific course in relation to the professors that teach it will be returned. Similar to this, a search for a professor will produce results with the professor's rating and reviews for the courses they have taught.
-- As a user, I want to search a class by class id, so that I can see the reviews for this specific class.
-- As a user, I want to search a class by class name, so that I can see the reviews for this class (the same class might be taught by many different professors).
-- As a user, I want to search for a class by professor name, so that I can see the classes he/she has taught.
+Using the search bar, a user can look up a professor or course by course ID, course name, or professor name. When users search for a course, the reviews and ratings for that specific course in relation to the professors that teach it will be returned. Similar to this, a search for a professor will produce results with the professor's rating and reviews for the courses they have taught.
+- As a user, I want to search a course by course id, so that I can see the reviews for this specific course.
+- As a user, I want to search a course by course name, so that I can see the reviews for this course (the same course might be taught by many different professors).
+- As a user, I want to search for a course by professor name, so that I can see the courses he/she has taught.
 ***
 ### Administrator
 An administrator is a super user with the authority to remove other users' reviews and even to block their accounts. The administrator is in charge of upholding the application's decorum by monitoring reviews and promptly removing any that include offensive language. The administrator has the authority to permanently block an account if a registered user violates the application's rules.
