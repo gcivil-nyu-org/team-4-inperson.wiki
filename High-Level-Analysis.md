@@ -4,8 +4,8 @@
 
 ***
 ## User Personas and Epics Description
-### Registered User
-A user with legitimate NYU credentials is considered to be a registered user in our system. Registered users are students who want to rate or review a course or a professor on RateNYU. Having an NYU credential is mandatory to rate or review anything on the application. Registered users can search a course or a professor by name and view the average rating and reviews written by other registered users. User registration reinforces robustness and increases the credibility of the reviews.
+### NYU Student
+A user with legitimate NYU credentials is considered to be an NYU Student in our system. NYU Students are students who want to rate or review a course or a professor on RateNYU, or just look at reviews without creating an account. Having an NYU credential is mandatory to rate or review anything on the application. NYU Students can search a course or a professor by name and view the average rating and reviews written by other NYU Students, with or without an account. User registration reinforces robustness and increases the credibility of the reviews.
 
 1. EPIC 1: Account Registration & Management
 
@@ -13,14 +13,14 @@ Creating an account is required if the user wishes to leave a review or rate any
 
 2. EPIC 2 : Write/Edit/Delete Reviews
 
-Registered users have the ability to find a professor or a course and can rate or review them. Other students can learn more about a course or professor with the aid of these reviews and ratings. A registered user can modify a review they have already published if they want to update it. A registered user can also delete their review.
+NYU Students with an account have the ability to find a professor or a course and can rate or review them. Other students can learn more about a course or professor with the aid of these reviews and ratings. An account holder can modify a review they have already published if they want to update it. An account holder user can also delete their review.
 
 3. EPIC 3 : Search Courses/Professors
 
 Using the search bar, a user can look up a professor or course by course ID, course name, or professor name. When users search for a course, the reviews and ratings for that specific course in relation to the professors that teach it will be returned. Similar to this, a search for a professor will produce results with the professor's rating and reviews for the courses they have taught.
 ***
-### Non-registered User
-A non-registered user is someone who does not have a RateNYU account. These users can only see courses and professors, as well as ratings and reviews. Non-registered users may be students who wish to learn about the quality of courses and instructors before enrolling at NYU and get a taste of what it's like to study at NYU.
+### Non-NYU Student
+A Non-NYU Student is someone who does not have a RateNYU account and is not able to create one. These users can only see courses and professors, as well as ratings and reviews. Non-NYU Students may be incoming students who wish to learn about the quality of courses and instructors before enrolling at NYU and get a taste of what it's like to study at NYU.
 1. EPIC 1: Search Courses/Professors
 
 Using the search bar, a user can look up a professor or course by course ID, course name, or professor name. When users search for a course, the reviews and ratings for that specific course in relation to the professors that teach it will be returned. Similar to this, a search for a professor will produce results with the professor's rating and reviews for the courses they have taught.
