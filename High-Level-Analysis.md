@@ -1,7 +1,6 @@
 # High Level Context Diagram
 
-![RateNYU](https://user-images.githubusercontent.com/85571053/192857127-8feedfb7-6f49-43e1-a67d-a1ded31601b8.png)
-
+![RateNYU](https://user-images.githubusercontent.com/85571053/193342922-f859966e-0c3b-41bc-a508-c34d66cd07b7.png)
 ***
 ## User Personas and Epics Description
 ### NYU Student
